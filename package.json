@@ -1,0 +1,15 @@
+{
+  "name": "qr-label-printing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/qr.test.mjs && node test/engine.test.mjs && node test/label.test.mjs && node test/poll-race.test.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "wrangler": "^4"
+  }
+}
